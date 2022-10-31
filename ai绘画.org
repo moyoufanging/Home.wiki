@@ -1,4 +1,62 @@
 * 1. 绘画平台
+** 国外
+| 价格               | URL                           | 备注                                                    | vpn?  | 类型        | diffusion？ |
+|--------------------+-------------------------------+---------------------------------------------------------+-------+-------------+-------------|
+| 新用户免费20次     | [[https://www.midjourney.com/][midjourney]]                    | 出图速度快，图片质量一般                                | n不需 |             |             |
+| 免费               | [[https://app.wombo.art/][wombo.art]]                     | NFT创作                                                 | y需要 |             |             |
+| 免费               | [[https://colab.research.google.com/github/huggingface/notebooks/blob/main/diffusers/stable_diffusion.ipynb#scrollTo=yEErJFjlrSWS ][Google Colab]]                  |                                                         | y     |             |             |
+| 排队申请           | [[https://openai.com/dall-e-2/][DALL·E 2]]                      | OpenAI开发、支持画笔、支持图层                          | n     |             |             |
+| 免费               | [[https://www.artbreeder.com/beta/collage ][artbreeder]]                    |                                                         | n     |             |             |
+| 200点数            | [[https://beta.dreamstudio.ai/][dreamstudio]]                   |                                                         | n     |             |             |
+| -                  | [[https://creator.nightcafe.studio/create/text-to-image?algo=stable ][nightcafe]]                     |                                                         | y     |             |             |
+| -                  | [[https://create.starryai.com/my-creations ][starryai]]                      | 提供图像完全所有权，可用于NFT                           | n     |             |             |
+|                    | [[https://runwayml.com/][Runway ML]]                     | 创建图像、动画、3d。                                    |       |             |             |
+|                    | [[https://www.fotor.com/][Fotor]]                         | 无需注册，NFT创作                                       |       |             |             |
+| 免费               | [[https://colab.research.google.com/github/altryne/sd-webui-colab/blob/main/Stable_Diffusion_WebUi_Altryne.ipynb ][webui]]                         |                                                         | y     |             |             |
+|                    | [[https://deepai.org/machine-learning-model/text2img][DeepAI]]                        | 开源                                                    | n     |             |             |
+| 免费               | [[https://colab.research.google.com/drive/1R2HJvufacjy7GNrGCwgSE3LbQBk5qcS3?usp=sharing ][替换图片]]                      |                                                         | y     |             |             |
+| 免费               | [[https://colab.research.google.com/drive/1Iy-xW9t1-OQWhb0hNxueGij8phCyluOh ][webui-AUTOMATIC1111版本]]       |                                                         | y     |             |             |
+| 免费               | [[https://github.com/THUDM/CogVideo ][生成视频]]                      |                                                         | n     | 4.git仓库   |             |
+| -                  | [[https://www.nvidia.com/en-us/studio/canvas/][PS插件-绘画生成图片]]           |                                                         | n     |             |             |
+| 免费               | [[https://colab.research.google.com/drive/1u5-zA330gbNGKVfXMW5e3cmllbfafNNB?usp=sharing ][3D模型]]                        |                                                         | y     |             |             |
+| -                  | [[https://art.elbo.ai/lbo][elbo]]                          | Looks like, lbo hasn't publically shared any images yet | n     |             |             |
+| -                  | [[https://deepdreamgenerator.com/][deepdreamgenerator]]            |                                                         | y     |             |             |
+| 免费               | [[https://github.com/lucidrains/big-sleep/][big-sleep]]                     | 基于Python，基于对抗网络                                | n     | 4.git仓库   |             |
+| -                  | [[https://nightcafe.studio/][nightcafe]]                     | 免费生成，付费购买                                      | n     |             |             |
+| -                  | [[https://www.craiyon.com/][craiyon]]                       | 公司：谷歌和Hugging Face。                              | y     |             |             |
+| -                  | [[https://novelai.net/][novelai]]                       |                                                         | n     |             |             |
+| 免费               | [[https://github.com/JingShing/novelai-colab-ver%20][novelai 免费版]]                |                                                         | n     | 4.git仓库   |             |
+| 免费               | [[https://github.com/lkwq007/stablediffusion-infinity%20][Sd-Outpainting]]                |                                                         | n     | 4.git仓库   |             |
+| 免费               | [[https://apps.apple.com/us/app/typaint-you-type-ai-paints/id1624024392 ][TyPaint]]                       |                                                         | n     | 2.apple app |             |
+| 新用户每天免费10次 | [[https://picso.ai/][PicSo]]                         |                                                         | n     |             |             |
+| 免费               | [[https://github.com/lkwq007/stablediffusion-infinity%20][sd-outpaing]]                   |                                                         | n     | 4.git仓库   |             |
+| 免费               | [[https://github.com/acheong08/Diffusion-ColabUI%20][Diffusion-novelai-colab 版本]]  |                                                         | n     | 4.git仓库   |             |
+| 免费               | [[https://github.com/JingShing/novelai-colab-ver%20][Diffusion-novelai-colab 版本2]] |                                                         | n     | 4.git仓库   |             |
+
+
+** 国内
+| 价格              | 名字+链接        | 类型         | diffusion？ | 备注                                                                                             |
+|-------------------+------------------+--------------+-------------+--------------------------------------------------------------------------------------------------|
+| 免费              | [[https://freehand.yunwooo.com/][Freehand意绘]]     | 1.在线web    |             | 访问失败：502 Bad Gateway                                                                        |
+| 免费              | [[https://www.picup.shop/text2image.html#/][皮卡智能AI]]       | 1.在线web    |             | 访问失败： {   "code": 1,    "data": null,    "msg": "Read timed out",    "time": 1667211085830} |
+| 暂时免费          | [[https://wenxin.baidu.com/moduleApi/ernieVilg?uid=1662457087375_978&traceid=][飞桨 文心大模型]]  | 1.在线web    |             | 有文档                                                                                           |
+| 部分免费          | [[https://6pen.art/][6pen]]             | 1.在线web    |             | 有文档                                                                                           |
+| 申请公测          | [[https://yige.baidu.com/#/][文心-一格]]        | 1.在线web    |             |                                                                                                  |
+| 免费              | [[https://ai.feilianyun.cn/][飞链云AI绘画版图]] | 1.在线web    |             |                                                                                                  |
+| 免费              | [[https://artpai.xyz/][PAI]]              | 1.在线web    |             |                                                                                                  |
+| 有免费次数 + 付费 | [[https://aizuohua.com/][爱作画]]           | 1.在线web    |             |                                                                                                  |
+| 免费              | [[https://js.design/pluginDetail?id=6322a4ab0eededcff6ba451a][即时AI]]           | 2.移动app    |             |                                                                                                  |
+| -                 | [[https://www.domo.cool/][大画家Domo]]       | 2.移动app    |             |                                                                                                  |
+| 付费 + 看广告     | [[https://link.zhihu.com/?target=https%3A//www.feishu.cn/invitation/page/add_contact/%3Ftoken%3Ddd8o7895-6809-42b5-9509-fe7d1c33216c][MuseArt]]          | 1.3.         |             |                                                                                                  |
+| 有免费次数 + 付费 | 盗梦师           | 3.微信小程序 |             |                                                                                                  |
+| -                 | 画几个画         | 3.微信小程序 |             |                                                                                                  |
+| 免费 + 看广告     | 智能画图         | 3.微信小程序 |             |                                                                                                  |
+| 有免费次数 + 付费 | 意见AI绘画       | 3.微信小程序 |             |                                                                                                  |
+** 模型下载
+|novelAI|https://huggingface.co/acheong08/secretAI/resolve/main/stableckpt/animefull-final-pruned/model.ckpt|
+|stable_diffusion|https://huggingface.co/CompVis/stable-diffusion-v-1-4-original/resolve/main/sd-v1-4.ckpt|
+|waifu_diffusion|https://huggingface.co/hakurei/waifu-diffusion-v1-3/resolve/main/wd-v1-3-float32.ckpt|
+|sd-v1-5|https://huggingface.co/runwayml/stable-diffusion-v1-5/resolve/main/v1-5-pruned-emaonly.ckpt|
 * 2. 自己搭建
 * 3. 使用教程
 ** 3.1 自己部署平台
