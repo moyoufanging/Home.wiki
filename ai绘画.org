@@ -76,4 +76,6 @@
 *** 3.5.3 跑团游戏
 *** 3.5.4 大富翁游戏制作教程
 ** 3.6 NFT创作
+[[https://github.com/moyoufanging/Home/wiki/NFT][NFT的wiki（github内）]]：整理了国内外NFT平台及特性
+
 * 新闻动态
