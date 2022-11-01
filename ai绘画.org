@@ -5,7 +5,7 @@
 ** 国外平台
 | 价格               | URL                           | 备注                                                    | vpn?  | 类型        | diffusion？ |
 |--------------------+-------------------------------+---------------------------------------------------------+-------+-------------+-------------|
-| 新用户免费20次     | [[https://www.midjourney.com/][midjourney]]                    | 出图速度快，图片质量一般                                | n不需 |             |             |
+| 新用户免费20次     | [[https://www.midjourney.com/][midjourney]]                    | 出图速度快，图片质量一般                                | n不需 | 1.在线web   |             |
 | 免费               | [[https://app.wombo.art/][wombo.art]]                     | NFT创作                                                 | y需要 |             |             |
 | 免费               | [[https://colab.research.google.com/github/huggingface/notebooks/blob/main/diffusers/stable_diffusion.ipynb#scrollTo=yEErJFjlrSWS ][Google Colab]]                  |                                                         | y     |             |             |
 | 排队申请           | [[https://openai.com/dall-e-2/][DALL·E 2]]                      | OpenAI开发、支持画笔、支持图层                          | n     |             |             |
@@ -55,6 +55,8 @@
 | -                 | 画几个画         | 3.微信小程序 |             |                                                                                                  |
 | 免费 + 看广告     | 智能画图         | 3.微信小程序 |             |                                                                                                  |
 | 有免费次数 + 付费 | 意见AI绘画       | 3.微信小程序 |             |                                                                                                  |
+| 每日免费次数      | [[https://creator.nolibox.com][画宇宙]]           | 1.           |             | 背靠百度文心模型，需要手机号注册                                                                         |
+
 ** 模型下载
 |novelAI|https://huggingface.co/acheong08/secretAI/resolve/main/stableckpt/animefull-final-pruned/model.ckpt|
 |stable_diffusion|https://huggingface.co/CompVis/stable-diffusion-v-1-4-original/resolve/main/sd-v1-4.ckpt|
@@ -73,4 +75,5 @@
 *** 3.5.2 宠物游戏制作教程
 *** 3.5.3 跑团游戏
 *** 3.5.4 大富翁游戏制作教程
+** 3.6 NFT创作
 * 新闻动态
